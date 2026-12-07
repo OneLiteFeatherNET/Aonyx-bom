@@ -23,7 +23,7 @@ dependencyResolutionManagement {
         create("libs") {
             version("aves", "1.16.7")
             version("xerus", "1.12.4")
-            version("mycelium.bom", "1.8.9")
+            version("mycelium.bom", "1.8.10")
             version("guira", "0.10.6")
             version("falco.bom", "3.0.2")
 

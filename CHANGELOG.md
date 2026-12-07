@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.8.10](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.8.9...0.8.10) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:falco-bom to v3.0.2 ([#117](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/117)) ([db93d85](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/db93d859f8d63ca86e91d933e336c9f2b3c7974a))
+* **deps:** update dependency net.onelitefeather:falco-bom to v3.0.3 ([#120](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/120)) ([6c928bf](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/6c928bf2962c0392f0967cc39c5fd74089764a96))
+* **deps:** update dependency net.onelitefeather:guira to v0.10.8 ([#121](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/121)) ([1bd4aa8](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/1bd4aa8a9cd0175ffc9cb1ccb0e660873ce65c47))
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.8.10 ([#122](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/122)) ([86ea230](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/86ea2305e3387c84611e7d28cfc79b0b5daa67d5))
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.8.11 ([#124](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/124)) ([5f2f043](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/5f2f043f877fe91bcd8c5a2e4c9b9a33fdad20f3))
+* **deps:** update dependency net.theevilreaper:aves to v1.16.8 ([#123](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/123)) ([b2e7752](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/b2e7752e92478a5f0eaab3dc3689b98dcea0001b))
+* **deps:** update dependency net.theevilreaper:xerus to v1.12.5 ([#125](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/125)) ([789a235](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/789a23598437a7ffa768771d2865f76b3e6000a2))
+
 ## [0.8.9](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.8.8...0.8.9) (2026-10-11)
 
 

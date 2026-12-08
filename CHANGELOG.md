@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.9.0](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.8.10...0.9.0) (2026-12-08)
+
+
+### Features
+
+* **deps:** update dependency net.theevilreaper:xerus to v1.13.0 ([33167ce](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/33167cece799ca58adbe18ec376f8faaaf76029f))
+* **deps:** update dependency net.theevilreaper:xerus to v1.13.0 ([#128](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/128)) ([33167ce](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/33167cece799ca58adbe18ec376f8faaaf76029f))
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:guira to v0.11.0 ([#130](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/130)) ([6f09ff4](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/6f09ff467e2e89ee6e51371401d324ccae52b11c))
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.9.0 ([#126](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/126)) ([5682619](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/5682619629478ab842ff8c92d3652849be501645))
+* **deps:** update dependency net.theevilreaper:aves to v1.17.0 ([#127](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/127)) ([230b4e7](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/230b4e7c32db2564b211a28796460ee381b0dc58))
+
 ## [0.8.10](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.8.9...0.8.10) (2026-12-07)
 
 

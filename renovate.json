@@ -11,6 +11,13 @@
     {
       "matchUpdateTypes": ["major", "minor", "patch"],
       "automerge": true
+    },
+    {
+      "description": "Minor updates of the mycelium BOM are features and trigger a minor release",
+      "matchPackageNames": ["net.onelitefeather:mycelium-bom"],
+      "matchUpdateTypes": ["minor"],
+      "semanticCommitType": "feat",
+      "groupName": null
     }
   ],
   "vulnerabilityAlerts": {

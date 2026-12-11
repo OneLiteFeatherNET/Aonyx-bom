@@ -4,12 +4,13 @@
     "github>OneLiteFeatherNET/renovate:default(OneLiteFeatherNET/mycelium-maintainers)",
     "github>OneLiteFeatherNET/renovate:minestom"
   ],
-  "labels": [
-    "renovate"
-  ],
   "packageRules": [
     {
-      "matchUpdateTypes": ["major", "minor", "patch"],
+      "matchUpdateTypes": [
+        "major",
+        "minor",
+        "patch"
+      ],
       "automerge": true
     },
     {
@@ -19,11 +20,5 @@
       "semanticCommitType": "feat",
       "groupName": null
     }
-  ],
-  "vulnerabilityAlerts": {
-    "labels": [
-      "security"
-    ],
-    "automerge": true
-  }
+  ]
 }

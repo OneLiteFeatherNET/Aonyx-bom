@@ -25,7 +25,7 @@ dependencyResolutionManagement {
             version("xerus", "1.13.1")
             version("mycelium.bom", "1.9.1")
             version("guira", "0.11.1")
-            version("falco.bom", "3.0.3")
+            version("falco.bom", "3.0.4")
 
             library("mycelium.bom", "net.onelitefeather", "mycelium-bom").versionRef("mycelium.bom")
             library("guira", "net.onelitefeather", "guira").versionRef("guira")

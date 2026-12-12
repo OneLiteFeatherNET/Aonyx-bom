@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.2](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.9.1...0.9.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:falco-bom to v3.0.4 ([#145](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/145)) ([c23df73](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/c23df7336a5b69463b9e85633848ae69d7ab3ab7))
+
 ## [0.9.1](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.9.0...0.9.1) (2026-12-08)
 
 

@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.10.0](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.9.1...0.10.0) (2026-12-24)
+
+
+### Features
+
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.10.0 ([#147](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/147)) ([37a5b4b](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/37a5b4b5b5780337cdc75aa00b91ce4aaf23a933))
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:falco-bom to v3.0.4 ([#145](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/145)) ([c23df73](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/c23df7336a5b69463b9e85633848ae69d7ab3ab7))
+* **deps:** update dependency net.theevilreaper:xerus to v1.14.0 ([#150](https://github.com/OneLiteFeatherNET/Aonyx-bom/issues/150)) ([19dea21](https://github.com/OneLiteFeatherNET/Aonyx-bom/commit/19dea213448b47a3474a643b3c42fc9779cd25d1))
+
 ## [0.9.1](https://github.com/OneLiteFeatherNET/Aonyx-bom/compare/0.9.0...0.9.1) (2026-12-08)
 
 
